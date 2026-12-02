@@ -1,0 +1,22 @@
+# Personal data: never commit watch history
+Drop_your_yt_history_file_here/
+h.json
+h.svg
+/*.html
+history.html
+watch-history.html
+/시청 기록*.html
+
+# Python / editor
+__pycache__/
+*.pyc
+venv/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Legacy Python prototype (time-based layout, superseded by web/).
+# Remove these three lines to publish it too.
+/index.py
+/json.py
+/svg.py
