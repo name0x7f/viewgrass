@@ -12,7 +12,7 @@ Your YouTube watch history as a 3D "contribution grass" calendar. Drop the file 
 
 ## Privacy
 
-Your file never leaves your browser. The page is static HTML and JavaScript. It has no server, no analytics, no cookies, no third-party scripts, and makes no network requests while reading your file. Read it in `web/js/`. Save and Share build the PNG locally in your browser. Share hands the image to your device's share sheet (or the clipboard); nothing is uploaded by this project.
+Your file never leaves your browser. The page is static HTML and JavaScript. It has no server, no analytics, no cookies, no third-party scripts, and makes no network requests while reading your file. Read it in `js/`. Save and Share build the PNG locally in your browser. Share hands the image to your device's share sheet (or the clipboard); nothing is uploaded by this project.
 
 ## Get your watch history
 
@@ -25,14 +25,7 @@ Korean and English exports are supported. A 100 MB+ file takes a few seconds; it
 
 ## Run it
 
-It is a static site. ES modules and workers need `http://`, so opening `index.html` by double-click will not work. From the repo root:
-
-```
-cd web
-python -m http.server 8080
-```
-
-Then open <http://localhost:8080>. Any static host works (GitHub Pages, Netlify, an S3 bucket). The included workflow `.github/workflows/pages.yml` publishes `web/` to GitHub Pages.
+It is a static site. ES modules and workers need `http://`, so opening `index.html` by double-click will not work. Any static host works (GitHub Pages, Netlify, an S3 bucket). The included workflow `.github/workflows/pages.yml` publishes the repository root to GitHub Pages.
 
 ## Limits
 
